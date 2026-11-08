@@ -24,6 +24,18 @@ Cupertino blendet die Seitenliste mit ☰ ein; Fluent bietet Suche und Zurück. 
 
 <img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/v2.10.0/docs/screenshots/themes/material-light.png" width="720" alt="Material Hell: Ansicht mit Farben & Design, anonymisierte Release-Aufnahme">
 
+<p>
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/de/01-uebersicht.png" width="360" alt="Einstellungsfenster 2.10.0, Übersicht mit Live-Vorschau">
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/de/12-zonen-editor.png" width="360" alt="Zonen-Editor für Plugin-Seiten">
+</p>
+<p>
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/de/10-eigene-ansichten.png" width="360" alt="Eigene Ansichten: Kacheln zu eigenen Seiten kombinieren">
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/de/07-game-mode.png" width="360" alt="Game-Mode-Einstellungen">
+</p>
+<p><img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/game-mode-intro.gif" width="400" alt="Game-Mode-Intro beim Spielstart"></p>
+
+Einstellungsfenster in 2.10.0 (Standard-Design Material Orange, Testinstanz mit Beispieldaten): Übersicht, Zonen-Editor, Eigene Ansichten, Game-Mode und das Game-Mode-Intro.
+
 Die bebilderte DE/EN-Anleitung ist in der EXE eingebettet und über das Fuchs-Symbol → **Anleitung öffnen** erreichbar. Die neuen Bilder wurden während der Release-Prüfung aufgenommen und anschließend anonymisiert; private Rohbilder werden nicht veröffentlicht. Display-Demos verwenden Beispieldaten.
 
 Companion bleibt **1.0.3** (separate APK im Release). Bei der 2.10.0-Abnahme liefen Game-Mode-Intro und KI-Status live am Redmi 8, die BF6-Rangliste am BeyondTV; das Pixel 10 Pro zeigte die Seitenrotation. Die Bildvergleichs-Suiten für eingebaute Seiten und Editor konnten ohne die Schrift Roboto nicht ausgewertet werden. USB-Display meldet Verbindung und liefert Vorschau; keine neue Kamera-/Fingerprüfung des seriellen Panels, keine serielle Bildratenmessung oder physische TV-Fernbedienungs-/Screenreader-Abnahme.
@@ -40,4 +52,16 @@ Weitere Themen: [Plugins](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/d
 
 Install signed themes directly on **View → Colors & design → Themes from the store**. Installation selects the theme automatically; **Save & apply** keeps it. Cupertino offers a collapsible sidebar, Fluent search and Back, Material contextual subpages. The shared store-request switch remains on Plugin store.
 
-The embedded bilingual illustrated guide and [light/dark gallery](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/screenshots/themes/README.md) use native release-test captures, anonymized afterwards. UI captures have German labels; display demos use synthetic data. Companion remains 1.0.3. Three-device navigation passed; physical USB-panel, TV-remote and screen-reader acceptance remains limited as described above.
+The embedded bilingual illustrated guide and [light/dark gallery](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/screenshots/themes/README.md) use native release-test captures, anonymized afterwards. The 2.10.0 settings captures below are in English; the older gallery captures have German labels; display demos use synthetic data. Companion remains 1.0.3. Three-device navigation passed; physical USB-panel, TV-remote and screen-reader acceptance remains limited as described above.
+
+<p>
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/en/01-uebersicht.png" width="360" alt="Settings window 2.10.0, overview with live preview">
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/en/12-zonen-editor.png" width="360" alt="Zone editor for plugin pages">
+</p>
+<p>
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/en/10-eigene-ansichten.png" width="360" alt="Custom views: combine tiles into your own pages">
+<img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/en/07-game-mode.png" width="360" alt="Game Mode settings">
+</p>
+<p><img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/game-mode-intro.gif" width="400" alt="Game Mode intro when a game starts"></p>
+
+Settings window in 2.10.0 (default Material Orange design, test instance with sample data): overview, zone editor, custom views, Game Mode and the Game Mode intro.
