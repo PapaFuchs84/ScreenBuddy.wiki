@@ -1,14 +1,36 @@
 <p align="center"><img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/v2.10.0/docs/logo/fuchslabs-logo.png" alt="FuchsLabs" width="96"></p>
 
-# ScreenBuddy 2.10.0
+# ScreenBuddy 2.11.0
 
 **Deutsch** · [English](#english)
 
 ScreenBuddy zeigt Systemwerte, Freunde, Spielstände, Blogs, Smart-Home-Werte, Streaming-Neustarts und Spotify auf USB-Display, Monitor und Companion-Geräten.
 
-[Download 2.10.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.10.0) · [Schnellstart](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/ANLEITUNG.md) · [Dokumentation](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/DOKUMENTATION.md) · [Release-Notizen](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/RELEASE-NOTES-2.10.0.md)
+[Download 2.11.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.11.0) · [Schnellstart](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/ANLEITUNG.md) · [Dokumentation](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/DOKUMENTATION.md) · [Game-Mode](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/GAME-MODE.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
+
+**Neu in 2.11.0 (08.11.2026):** Game-Mode im Cockpit-Design (große FPS-Kachel, GPU/CPU mit Ring, Verläufe), FPS-Messung per Knopfdruck, Hinweise zu Anti-Cheat-Spielen. Das EXE-Release ist unsigniert, die Companion-App bleibt 1.0.3. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
 
 **Neu in 2.10.0 (07.11.2026):** Plugin-Seiten mit Zonen-Layout (Manifest v2) und Seiten-Editor, Eigene Ansichten, Game-Mode mit Logo-Intro, KI-Status (Claude Code und Codex), Sperrzone pro Gerät, Standard-Theme Material Orange, Spotify mit zuletzt gespieltem Titel (Tipp aufs Cover öffnet Spotify am PC), BF6-Suche per Spieler-ID. Das EXE-Release ist unsigniert. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
+
+## Game-Mode (ab 2.11.0)
+
+Der Game-Mode zeigt beim Spielen automatisch eine eigene Ansicht auf dem Display. Ab 2.11.0 gibt es die **Cockpit-Ansicht**:
+
+- große **FPS**-Kachel mit Verlauf, **Frametime** mit Kurve, **GPU** und **CPU** mit großer Zahl und Ring, **VRAM**, **Spielzeit**, **Ping**, Spiellogo
+- Warnfarben: ab 80 % gelb, ab 90 % rot
+- Anlegen: **Seiten › Eigene Ansichten › + Game-Mode › Übernehmen**, danach **Seiten › Game-Mode** aktivieren und die Ansicht wählen
+
+![Cockpit mit echten Werten (Battlefield 6)](https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.11/de/game-mode-cockpit.png)
+
+### FPS-Messung
+
+ScreenBuddy liest die Windows-Present-Ereignisse (ETW) ohne Eingriff in das Spiel. Dafür braucht der Benutzer einmalig die Gruppe „Leistungsprotokollbenutzer“:
+
+1. **Seiten › Game-Mode › FPS-Messung aktivieren** klicken (einmal Windows-Abfrage, kein Dauer-Admin).
+2. Einmal **ab- und wieder anmelden**.
+3. **ScreenBuddy vor dem Spiel starten.** Spiele mit Anti-Cheat (z. B. Battlefield 6 / EA) lassen neue Messsitzungen nicht mehr zu, sobald sie laufen; eine vorher angelegte Sitzung funktioniert.
+
+Grenzen: Microsoft-Store-/UWP-Spiele, Streaming-/Cloud-Spiele und Spiele ohne DXGI-Ereignisse (z. B. reine Vulkan/OpenGL-Pfade) zeigen `n/a`. Läuft HWiNFO und verfolgt es genau dieses Spiel, nutzt ScreenBuddy als Ersatz dessen „PresentMon“-Sensoren (nur lesend).
 
 ## Menü und Themes
 
@@ -44,9 +66,11 @@ Weitere Themen: [Plugins](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/d
 
 ## English
 
+**New in 2.11.0 (2026-11-08):** Game Mode in the Cockpit design (large FPS tile, GPU/CPU rings, history curves), FPS measurement at the click of a button, notes on anti-cheat games. The EXE release is unsigned; the Companion app stays at 1.0.3. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
+
 **New in 2.10.0 (2026-11-07):** plugin pages with a zone layout (manifest v2) and page editor, custom views, Game Mode with logo intro, AI status (Claude Code and Codex), keepout per device, new default theme Material Orange, Spotify with last played track (tapping the cover opens Spotify on the PC), BF6 lookup by player ID. The EXE release is unsigned. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
 
-[Download 2.10.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.10.0) · [README](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/README.en.md) · [Menu and theme guide](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/NAVIGATION.en.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
+[Download 2.11.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.11.0) · [README](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/README.en.md) · [Menu and theme guide](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/NAVIGATION.en.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
 
 **View** contains Overview, Display, Pages & order and **Colors & design**. **Pages** groups data sources. **App** contains Companion, plugins, the plugin store, Arrange plugin page (from 2.10.0) and updates. Material keeps a separate **Extensions** destination for plugins; Colors & design is under **View**.
 
@@ -65,3 +89,23 @@ The embedded bilingual illustrated guide and [light/dark gallery](https://github
 <p><img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/game-mode-intro.gif" width="400" alt="Game Mode intro when a game starts"></p>
 
 Settings window in 2.10.0 (default Material Orange design, test instance with sample data): overview, zone editor, custom views, Game Mode and the Game Mode intro.
+
+### Game Mode (since 2.11.0)
+
+Game Mode automatically shows a dedicated view on your display while you play. Since 2.11.0 there is the **Cockpit view**:
+
+- large **FPS** tile with history, **frametime** with a curve, **GPU** and **CPU** with a big number and ring, **VRAM**, **session time**, **ping**, game logo
+- warning colours: yellow from 80%, red from 90%
+- Set up: **Pages › Custom views › + Game-Mode › Apply**, then enable **Pages › Game-Mode** and choose the view
+
+![Cockpit with live values (Battlefield 6)](https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.11/de/game-mode-cockpit.png)
+
+#### FPS measurement
+
+ScreenBuddy reads Windows present events (ETW) without touching the game. The user needs membership in the “Performance Log Users” group once:
+
+1. Click **Pages › Game-Mode › Enable FPS measurement** (one Windows prompt, no permanent administrator).
+2. **Sign out and back in** once.
+3. **Start ScreenBuddy before the game.** Anti-cheat games (e.g. Battlefield 6 / EA) refuse new trace sessions once they run; a session created earlier keeps working.
+
+Limits: Microsoft Store/UWP games, streamed/cloud games and games without DXGI events (e.g. pure Vulkan/OpenGL paths) show `n/a`. If HWiNFO runs and tracks exactly this game, ScreenBuddy uses its “PresentMon” sensors as a read-only fallback. The labels in the screenshot are German.
