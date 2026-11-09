@@ -8,7 +8,9 @@ ScreenBuddy zeigt Systemwerte, Freunde, Spielstände, Blogs, Smart-Home-Werte, S
 
 [Download 2.11.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.11.0) · [Schnellstart](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/ANLEITUNG.md) · [Dokumentation](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/DOKUMENTATION.md) · [Game-Mode](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/GAME-MODE.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
 
-**Neu in 2.11.0 (08.11.2026):** Game-Mode im Cockpit-Design (große FPS-Kachel, GPU/CPU mit Ring, Verläufe), FPS-Messung per Knopfdruck, Hinweise zu Anti-Cheat-Spielen. Das EXE-Release ist unsigniert, die Companion-App bleibt 1.0.3. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
+**Neu in 2.11.0 (08.11.2026):** Game-Mode im Cockpit-Design (große FPS-Kachel, GPU/CPU mit Ring, Verläufe), FPS-Messung per Knopfdruck, Hinweise zu Anti-Cheat-Spielen. Das EXE-Release ist unsigniert. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
+
+**Neu: Companion 1.1.0 (09.11.2026, eigenes Release):** dunkles Design und optionale Automatik, die die Anzeige beim PC-Start öffnet und beim Beenden schließt; für gesperrte Geräte gibt es einen TCP-Fallback. Am Redmi 8 gemessen: Auto-Aus nach ca. 2,5 Minuten, Auto-Auf nach ca. 74 Sekunden (Android drosselt Alarme). Der TV schließt nur die Anzeige; Pixel und ein echter PC-Start/-Ende am TV sind nicht gemessen. [Release](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/companion-v1.1.0) · [Anleitung](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/COMPANION.md#automatik-companion-110)
 
 **Neu in 2.10.0 (07.11.2026):** Plugin-Seiten mit Zonen-Layout (Manifest v2) und Seiten-Editor, Eigene Ansichten, Game-Mode mit Logo-Intro, KI-Status (Claude Code und Codex), Sperrzone pro Gerät, Standard-Theme Material Orange, Spotify mit zuletzt gespieltem Titel (Tipp aufs Cover öffnet Spotify am PC), BF6-Suche per Spieler-ID. Das EXE-Release ist unsigniert. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
 
@@ -60,13 +62,15 @@ Einstellungsfenster in 2.10.0 (Standard-Design Material Orange, Testinstanz mit 
 
 Die bebilderte DE/EN-Anleitung ist in der EXE eingebettet und über das Fuchs-Symbol → **Anleitung öffnen** erreichbar. Die neuen Bilder wurden während der Release-Prüfung aufgenommen und anschließend anonymisiert; private Rohbilder werden nicht veröffentlicht. Display-Demos verwenden Beispieldaten.
 
-Companion bleibt **1.0.3** (separate APK im Release). Bei der 2.10.0-Abnahme liefen Game-Mode-Intro und KI-Status live am Redmi 8, die BF6-Rangliste am BeyondTV; das Pixel 10 Pro zeigte die Seitenrotation. Die Bildvergleichs-Suiten für eingebaute Seiten und Editor konnten ohne die Schrift Roboto nicht ausgewertet werden. USB-Display meldet Verbindung und liefert Vorschau; keine neue Kamera-/Fingerprüfung des seriellen Panels, keine serielle Bildratenmessung oder physische TV-Fernbedienungs-/Screenreader-Abnahme.
+Companion ist jetzt **1.1.0** (separates Release [companion-v1.1.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/companion-v1.1.0)). Bei der 2.10.0-Abnahme liefen Game-Mode-Intro und KI-Status live am Redmi 8, die BF6-Rangliste am BeyondTV; das Pixel 10 Pro zeigte die Seitenrotation. Die Bildvergleichs-Suiten für eingebaute Seiten und Editor konnten ohne die Schrift Roboto nicht ausgewertet werden. USB-Display meldet Verbindung und liefert Vorschau; keine neue Kamera-/Fingerprüfung des seriellen Panels, keine serielle Bildratenmessung oder physische TV-Fernbedienungs-/Screenreader-Abnahme.
 
 Weitere Themen: [Plugins](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/PLUGIN-SYSTEM.md) · [Plugin-Tutorial](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/PLUGIN-TUTORIAL.md) · [Themes](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/THEMES.md) · [Spotify](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/SPOTIFY.md) · [Companion](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/COMPANION.md) · [Alle Dokumente](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/README.md)
 
 ## English
 
-**New in 2.11.0 (2026-11-08):** Game Mode in the Cockpit design (large FPS tile, GPU/CPU rings, history curves), FPS measurement at the click of a button, notes on anti-cheat games. The EXE release is unsigned; the Companion app stays at 1.0.3. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
+**New in 2.11.0 (2026-11-08):** Game Mode in the Cockpit design (large FPS tile, GPU/CPU rings, history curves), FPS measurement at the click of a button, notes on anti-cheat games. The EXE release is unsigned. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
+
+**New: Companion 1.1.0 (2026-11-09, separate release):** dark design and an optional automatic mode that opens the display when the PC starts and closes it when it ends; locked devices get a TCP fallback. Measured on the Redmi 8: auto-off after about 2.5 minutes, auto-on after about 74 seconds (Android throttles alarms). The TV only closes the display; the Pixel and a real PC start/stop on the TV were not measured. [Release](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/companion-v1.1.0) · [Guide](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/COMPANION.en.md#automatic-mode-companion-110)
 
 **New in 2.10.0 (2026-11-07):** plugin pages with a zone layout (manifest v2) and page editor, custom views, Game Mode with logo intro, AI status (Claude Code and Codex), keepout per device, new default theme Material Orange, Spotify with last played track (tapping the cover opens Spotify on the PC), BF6 lookup by player ID. The EXE release is unsigned. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
 
@@ -76,7 +80,7 @@ Weitere Themen: [Plugins](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/d
 
 Install signed themes directly on **View → Colors & design → Themes from the store**. Installation selects the theme automatically; **Save & apply** keeps it. Cupertino offers a collapsible sidebar, Fluent search and Back, Material contextual subpages. The shared store-request switch remains on Plugin store.
 
-The embedded bilingual illustrated guide and [light/dark gallery](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/screenshots/themes/README.md) use native release-test captures, anonymized afterwards. The 2.10.0 settings captures below are in English; the older gallery captures have German labels; display demos use synthetic data. Companion remains 1.0.3. Three-device navigation passed; physical USB-panel, TV-remote and screen-reader acceptance remains limited as described above.
+The embedded bilingual illustrated guide and [light/dark gallery](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/screenshots/themes/README.md) use native release-test captures, anonymized afterwards. The 2.10.0 settings captures below are in English; the older gallery captures have German labels; display demos use synthetic data. The captures predate Companion 1.1.0 (separate release). Three-device navigation passed; physical USB-panel, TV-remote and screen-reader acceptance remains limited as described above.
 
 <p>
 <img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/main/docs/screenshots/2.10/en/01-uebersicht.png" width="360" alt="Settings window 2.10.0, overview with live preview">
