@@ -1,14 +1,14 @@
 <p align="center"><img src="https://raw.githubusercontent.com/PapaFuchs84/ScreenBuddy/v2.10.0/docs/logo/fuchslabs-logo.png" alt="FuchsLabs" width="96"></p>
 
-# ScreenBuddy 2.15.0
+# ScreenBuddy 2.15.1
 
 **Deutsch** · [English](#english)
 
 ScreenBuddy zeigt Systemwerte, Freunde, Spielstände, Blogs, Smart-Home-Werte, Streaming-Neustarts und Spotify auf USB-Display, Monitor und Companion-Geräten.
 
-[Download 2.15.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.15.0) · [Schnellstart](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/ANLEITUNG.md) · [Dokumentation](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/DOKUMENTATION.md) · [Game-Mode](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/GAME-MODE.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
+[Download 2.15.1](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.15.1) · [Schnellstart](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/ANLEITUNG.md) · [Dokumentation](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/DOKUMENTATION.md) · [Game-Mode](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/GAME-MODE.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.md)
 
-**Neu in 2.15.0 (22.11.2026):** Theme „Vice Sunset" (Pastell-Retro-Dämmerung) unter Farben & Design: Display-Kopfzeile mit Sonne und Palmen, native und Web-Einstellungen, Game-Mode-Intro mit Comic-Szene, Titel in Bangers (SIL OFL). Companion bleibt 1.2.0. [Details](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/THEMES.md#vice-sunset-neu)
+**Neu in 2.15.1 (26.11.2026):** Einheitliche obere Leiste auf Plugin-Seiten, eigenen Ansichten (inkl. Game-Mode-Ansicht) und im Hardware-HUD. Companion bleibt 1.2.0. Davor, 2.15.0 (22.11.2026): Theme „Vice Sunset" (Pastell-Retro-Dämmerung) unter Farben & Design: Display-Kopfzeile mit Sonne und Palmen, native und Web-Einstellungen, Game-Mode-Intro mit Comic-Szene, Titel in Bangers (SIL OFL). Companion bleibt 1.2.0. [Details](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/THEMES.md#vice-sunset-neu)
 
 **Neu in 2.14.0 (21.11.2026):** Eigener Anzeigename pro Freund in der Freundesliste (Discord, Steam, Xbox, PlayStation): erscheint statt des Plattformnamens auf Display und Companion; Einstellungen → Freunde → Anzeigenamen.
 
@@ -78,7 +78,7 @@ Weitere Themen: [Plugins](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/d
 
 ## English
 
-**New in 2.15.0 (2026-11-22):** “Vice Sunset” theme (pastel retro dusk) under Colours & design: display header with sun and palms, native and web settings, game-mode intro with comic scene, titles in Bangers (SIL OFL). Companion stays 1.2.0. [Details](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/THEMES.md#vice-sunset-new)
+**New in 2.15.1 (2026-11-26):** Unified top bar on plugin pages, custom views (including the Game Mode view) and the Hardware HUD. Companion stays 1.2.0. Before that, 2.15.0 (2026-11-22): “Vice Sunset” theme (pastel retro dusk) under Colours & design: display header with sun and palms, native and web settings, game-mode intro with comic scene, titles in Bangers (SIL OFL). Companion stays 1.2.0. [Details](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/THEMES.md#vice-sunset-new)
 
 **New in 2.14.0 (2026-11-21):** Custom display name per friend in the combined friends list (Discord, Steam, Xbox, PlayStation): shown instead of the platform name on display and Companion; Settings → Friends → Display names.
 
@@ -94,7 +94,7 @@ Weitere Themen: [Plugins](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/d
 
 **New in 2.10.0 (2026-11-07):** plugin pages with a zone layout (manifest v2) and page editor, custom views, Game Mode with logo intro, AI status (Claude Code and Codex), keepout per device, new default theme Material Orange, Spotify with last played track (tapping the cover opens Spotify on the PC), BF6 lookup by player ID. The EXE release is unsigned. [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
 
-[Download 2.15.0](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.15.0) · [README](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/README.en.md) · [Menu and theme guide](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/NAVIGATION.en.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
+[Download 2.15.1](https://github.com/PapaFuchs84/ScreenBuddy/releases/tag/v2.15.1) · [README](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/README.en.md) · [Menu and theme guide](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/docs/NAVIGATION.en.md) · [Changelog](https://github.com/PapaFuchs84/ScreenBuddy/blob/main/CHANGELOG.en.md)
 
 **View** contains Overview, Display, Pages & order and **Colors & design**. **Pages** groups data sources. **App** contains Companion, plugins, the plugin store, Arrange plugin page (from 2.10.0) and updates. Material keeps a separate **Extensions** destination for plugins; Colors & design is under **View**.
 
